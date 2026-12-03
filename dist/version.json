@@ -1,9 +1,9 @@
 {
   "name": "Popicon",
-  "version": 1,
+  "version": 2,
   "font_file": "popicon.woff2",
   "css_file": "popicon.css",
-  "woff2_sha256": "eb9d9f548f2293c7633be7f5216f34af760d055c9bf00f7efd320fbec5c1aa61",
-  "css_sha256": "f2e645b5b580837db603cfac8bf05217192dcb32960a22698dc3e97e907aa777",
+  "woff2_sha256": "f5bb80b8e281746f782de34b8c81506564b3d245ff1674dd908a5f1abeb21ffa",
+  "css_sha256": "94656d3a7292c283ac0a4ebf77ec8f3a11970c72b989c9afd0f4dc9d7a375ac6",
   "mappings": 108
 }
