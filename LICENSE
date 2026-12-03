@@ -1,0 +1,6 @@
+Popicon font licensing status
+=============================
+
+The supplied WOFF2 embeds the attribution "Copyright (c) Henk Leerssen" and the homepage https://www.allroundwebsite.com. The supplied files do not establish a blanket license for the font or all glyphs. This file therefore does not grant a new license. Preserve and follow each applicable upstream license and attribution for glyphs whose provenance is known. Contact the copyright holder for permission terms where needed.
+
+The CSS distribution retains its supplied content except for removal of the obsolete .pi-floppydisk and .pi-sackcoins declarations and the v=1 font URL. No separate CSS license grant is added here.
